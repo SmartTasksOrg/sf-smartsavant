@@ -12,6 +12,23 @@ Keywords: design review · stakeholder analysis · decision council · red-team 
 
 ---
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **sf-smartsavant** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** none declared â€” this repo stands alone at the base of its chain.
+
+**Dependent repos that build on it (downstream):** none declared yet.
+
+```mermaid
+flowchart TD
+  sf_smartsavant([sf-smartsavant]):::self
+  fam([SmartTasks / IAIso family]) -.composes with.- sf_smartsavant
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## 🔎 Symptoms you may be seeing
 
 - Decisions get made from **one perspective** and the blind spot surfaces later.
